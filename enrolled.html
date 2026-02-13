@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="availablecourse.js"></script>
+
+    <style>
+
+body{
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Heading */
+h1{
+    color: white;
+    margin-top: 40px;
+    margin-bottom: 30px;
+}
+
+/* Form container */
+form{
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    width: 350px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+/* Labels */
+label{
+    display: block;
+    margin-bottom: 8px;   /* Space between label and input */
+    font-weight: 600;
+}
+
+/* Inputs and Select */
+input, select{
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 20px;  /* Space between fields */
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+/* Table Styling */
+table{
+     width: 60%;
+    margin-top: 20px;
+    margin-bottom: 50px;
+    border-collapse: collapse;
+    background-color: white;   /* Table white */
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Table header */
+th{
+    background-color: #2a5298;
+    color: white;
+    padding: 10px;
+}
+
+/* Table data */
+td{
+    padding: 10px;
+    text-align: center;
+}
+
+/* Border */
+th, td{
+    border: 1px solid #ddd;
+}
+
+/* Hover effect - light pink */
+tr:hover{
+    background-color: #ffd6e7;   /* Light pink */
+}
+
+
+/* Button */
+button{
+    width: 100%;
+    height: 30px;     /* Button size */
+    border: none;
+    border-radius: 6px;
+    background-color: #2a5298;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Hover effect */
+button:hover{
+    background-color: yellow;
+    color: black;
+}
+
+</style>
+
+</head>
+<body>
+    <h1>Enrolled</h1>
+
+     <table align="Centre" border="1">
+        <tr>
+            <th width="150">Name</th>
+            <th width="200">Email</th>
+            <th width="150">CourseName</th>
+        </tr>
+
+        <tbody align="Centre" id="enrolledtable"></tbody>
+    </table>
+
+    <script type="text/javascript">
+        window.onload = function (){
+            showEnrolledTable();
+        };
+
+    </script>
+
+
+</body>
+</html>
